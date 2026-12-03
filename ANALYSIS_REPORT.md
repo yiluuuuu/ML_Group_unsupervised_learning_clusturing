@@ -1,5 +1,8 @@
 # Technical Analysis Report: Unsupervised Sentiment Analysis of Ethio Telecom (telebirr) Comments
 
+**Course:** Machine Learning — Assignment 2 | **Instructor:** Dr. Fantahun  
+**Group Members:** 1. Yilkal Bewuketu, 2. Yonatan Alebachew, 3. Zelalem Mengistu, 4. Worku Mengesah
+
 ## 1. Executive Summary
 This project implements and evaluates an unsupervised sentiment analysis pipeline on **5,404 audited real-world comments** (retained from **12,510 raw comments**) that directly evaluate **Ethio Telecom's telebirr** services across **Google Play Store** (`4,770`), **YouTube** (`410`), and **Apple App Store** (`224`). We implement and compare three clustering algorithms—**K-Means**, **K-Medoids (Voronoi + FastPAM1 swap refinement)**, and **Agglomerative Hierarchical Clustering (Ward linkage)**—configured for **three sentiment clusters** (*Positive*, *Neutral*, and *Negative*).
 

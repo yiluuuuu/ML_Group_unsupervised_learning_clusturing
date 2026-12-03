@@ -251,9 +251,16 @@ def build_pptx(out_pptx: Path) -> None:
 
     p3 = t2.add_paragraph()
     p3.space_before = Pt(18)
-    p3.text = "Machine Learning Assignment-2  |  Single-Institution Focus: Ethio Telecom (telebirr)  |  5,404 Audited Comments"
+    p3.text = "Machine Learning Assignment-2  |  Instructor: Dr. Fantahun  |  Ethio Telecom (telebirr) — 5,404 Audited Comments"
     p3.font.size = Pt(14)
     p3.font.color.rgb = RGBColor(203, 213, 225)
+
+    p4 = t2.add_paragraph()
+    p4.space_before = Pt(14)
+    p4.text = "Group Members:  1. Yilkal Bewuketu   |   2. Yonatan Alebachew   |   3. Zelalem Mengistu   |   4. Worku Mengesah"
+    p4.font.size = Pt(15)
+    p4.font.bold = True
+    p4.font.color.rgb = WHITE
 
     # --- Slide 2: Project Objectives & Single-Institution Scope ---
     s2 = prs.slides.add_slide(blank)

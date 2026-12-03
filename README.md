@@ -2,6 +2,10 @@
 
 Machine Learning Assignment-2 project comparing **K-Means**, **K-Medoids (`KMedoidsPAM`)**, and **Agglomerative Hierarchical Clustering (Ward linkage)** ($k = 3$: *Positive*, *Neutral*, *Negative*) on **5,404 audited real-world comments** (filtered from **12,510 raw comments**) evaluating **Ethio Telecom's telebirr** platform across **Google Play Store**, **YouTube**, and **Apple App Store**.
 
+**Instructor:** Dr. Fantahun  
+**Group Members:** Yilkal Bewuketu, Yonatan Alebachew, Zelalem Mengistu, Worku Mengesah (see [GROUP_MEMBERS.md](GROUP_MEMBERS.md))  
+**Live Streamlit App:** https://mlgroupunsupervisedlearningclusturing-adh58skdalzg4f2fg9wvht.streamlit.app/
+
 ---
 
 ## 1. Project Structure

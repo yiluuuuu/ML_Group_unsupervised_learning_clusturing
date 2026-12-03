@@ -157,6 +157,15 @@ def main() -> None:
         ],
     )
     st.sidebar.markdown("---")
+    st.sidebar.subheader("Group Members")
+    st.sidebar.markdown(
+        "1. **Yilkal Bewuketu**\n"
+        "2. **Yonatan Alebachew**\n"
+        "3. **Zelalem Mengistu**\n"
+        "4. **Worku Mengesah**\n\n"
+        "*Instructor: Dr. Fantahun*"
+    )
+    st.sidebar.markdown("---")
     st.sidebar.info(
         "**Institution:** Ethio Telecom (telebirr)\n\n"
         f"**Raw Comments:** {prep_stats['raw_total']:,}\n\n"
@@ -166,8 +175,15 @@ def main() -> None:
 
     st.title("Ethio Telecom (telebirr) — Unsupervised Sentiment Analysis")
     st.caption(
-        "Machine Learning Assignment-2 | Comparing K-Means, K-Medoids, and Agglomerative Hierarchical Clustering (k = 3)"
+        "Machine Learning Assignment-2 | Instructor: Dr. Fantahun | "
+        "Group Members: Yilkal Bewuketu, Yonatan Alebachew, Zelalem Mengistu, Worku Mengesah"
     )
+    with st.expander("Group Members & Project Team", expanded=(page == "1. Overview & Dataset Audit")):
+        g1, g2, g3, g4 = st.columns(4)
+        g1.markdown("**1.** Yilkal Bewuketu")
+        g2.markdown("**2.** Yonatan Alebachew")
+        g3.markdown("**3.** Zelalem Mengistu")
+        g4.markdown("**4.** Worku Mengesah")
 
     if page == "1. Overview & Dataset Audit":
         c1, c2, c3, c4 = st.columns(4)

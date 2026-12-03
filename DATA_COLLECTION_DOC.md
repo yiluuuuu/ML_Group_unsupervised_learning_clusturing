@@ -1,5 +1,7 @@
 # Data Collection Documentation — Ethio Telecom (telebirr) Sentiment Dataset
 
+**Instructor:** Dr. Fantahun | **Group Members:** 1. Yilkal Bewuketu, 2. Yonatan Alebachew, 3. Zelalem Mengistu, 4. Worku Mengesah
+
 ## 1. Scope and Single-Institution Constraint
 In strict compliance with Dr. Fantahun's requirements:
 1. **Single Ethiopian Institution:** All data targets **Ethio Telecom**, specifically its **telebirr** digital financial platform (`telebirr SuperApp`, `telebirr`, `telebirr Remit`, and `telebirr partner`).
