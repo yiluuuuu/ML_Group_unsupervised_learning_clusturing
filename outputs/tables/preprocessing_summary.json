@@ -1,0 +1,31 @@
+{
+  "raw_total": 12510,
+  "removed_official_replies": 128,
+  "removed_noise_short_empty_gibberish": 3904,
+  "removed_youtube_content_meta_or_non_eval": 1468,
+  "removed_store_names_and_non_opinion": 369,
+  "removed_duplicates": 1237,
+  "cleaned_total": 5404,
+  "by_platform": {
+    "Google Play": 4770,
+    "YouTube": 410,
+    "Apple App Store": 224
+  },
+  "by_channel": {
+    "telebirr SuperApp": 4770,
+    "telebirr Official (@telebirr_et)": 225,
+    "telebirr": 199,
+    "YouTube telebirr Discussions": 145,
+    "Ethio telecom Official (@Ethio_telecom)": 40,
+    "telebirr Remit": 23,
+    "telebirr partner": 2
+  },
+  "by_language": {
+    "English": 4616,
+    "Amharic (Ge'ez)": 496,
+    "Other / Unclassified": 169,
+    "Amharic (Transliterated)": 50,
+    "Afaan Oromoo": 39,
+    "Mixed (Amharic-English)": 34
+  }
+}

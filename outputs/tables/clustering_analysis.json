@@ -1,0 +1,339 @@
+{
+  "baseline_pure_tfidf": {
+    "representation": "Pure TF-IDF + LSA (100D)",
+    "silhouette": 0.0557,
+    "davies_bouldin": 3.6944,
+    "calinski_harabasz": 217.51,
+    "cluster_sizes": [
+      3724,
+      469,
+      1211
+    ]
+  },
+  "algorithms": {
+    "K-Means": {
+      "clusters": {
+        "Positive": {
+          "count": 2648,
+          "percentage": 49.0,
+          "top_terms": [
+            "good",
+            "best",
+            "nice",
+            "thank",
+            "easi",
+            "like",
+            "fast",
+            "love",
+            "amaz",
+            "great",
+            "wow",
+            "simpl",
+            "excel",
+            "servic",
+            "በጣም"
+          ],
+          "representative_comments": [
+            "Galatoomi atiis😘",
+            "It is so good but it will be best if you add international money transfer method example to buy goods from international online shops( ebay, alibaba, amazone). This simplify our life",
+            "The app it's very good for all paying a bill, sending money, fuel and airplan ticket, it's the best .",
+            "Telebir forever",
+            "A very good App for banking and savings but it should be improved to allow users top up their account from the balance they have in their sim or topping up balance by cards which we buy from any shop and thank you for the good features you give to the app.",
+            "perfect Ethiopian 🇪🇹app"
+          ]
+        },
+        "Neutral": {
+          "count": 1022,
+          "percentage": 18.91,
+          "top_terms": [
+            "use",
+            "በጣም",
+            "interest",
+            "new",
+            "import",
+            "work",
+            "servic",
+            "updat",
+            "app",
+            "super",
+            "favorit",
+            "better",
+            "need",
+            "pleas",
+            "open"
+          ],
+          "representative_comments": [
+            "ሽልማቱ በፁፊ እንጅ በተግባር አጣን",
+            "wabii badada",
+            "Gr8 app",
+            "telebirr bankii Mara of keessatti hammateef Karaa salpaadhaan das dadabarsa malaqa kan mijate",
+            "Tele birr your #1choice use Tele birr",
+            "you suke"
+          ]
+        },
+        "Negative": {
+          "count": 1734,
+          "percentage": 32.09,
+          "top_terms": [
+            "not",
+            "work",
+            "not work",
+            "updat",
+            "pleas",
+            "cannot",
+            "open",
+            "fix",
+            "tri",
+            "problem",
+            "say",
+            "even",
+            "time",
+            "no",
+            "crash"
+          ],
+          "representative_comments": [
+            "SIM detection. This app, whenever once stops allowing me to login, throwing the famous error, please insert the SIM card that is associated with this account. Very frustrating. There are no VPNs, Data roaming or anything if your telecom does not accept. I'm using iPhone 12 Pro Max, everything up-to-date and still I'm having lots of problems with this app. It needs a lot of work",
+            "The features in the app do not work well. When I tried to transfer a package to my phone, they deducted the money from my account but did not send the package to my phone. Its been four days. I called 127 five times and they are of no help. They do not even connect you to their supervisor when asked. They just give silly reasons.",
+            "It requires mobile sim network only. And is not accessible by other networks (wifi or 2nd sim internet networks). So when the mobile Sim's internet network is not working or has lesser balance, we cannot access our telebirr birr account for any transactions. Even to the extent IT IS NOT POSSIBLE TO BUY AIRTIME OR RECHARGE BALANCE to the same mobile Sim. So, considering this implications, it must either work on other networks or usable when there is no sim balance.",
+            "Stopped working on iOS 27. It's been 3 weeks now and the app is still not working says \"please insert sim\" while a sim is already there. the support told me they released an update but i did not receive any update, ended up redownloading the app just in case but nothing changed. Very frustrating honestly. Tele needs to address this issue, come on now",
+            "The latest update is not gonna work for us. I cannot even screenshot my receipt. Whats my Evidence. The app should provide receipt for every single payment with full information,however it provide all in one paper with out telling for whom it was paid.",
+            "The worst app. It is hard to purchase a package. I give it 1 star. Please make some updates in its backend logic. do not put everything on the server. You have to make some of the ui static. Otherwise, it always becomes congested and busy with the system."
+          ]
+        }
+      },
+      "centroid_distance_matrix": {
+        "Positive": {
+          "Positive": 0.0,
+          "Neutral": 1.4041,
+          "Negative": 1.3139
+        },
+        "Neutral": {
+          "Positive": 1.4041,
+          "Neutral": 0.0,
+          "Negative": 1.1389
+        },
+        "Negative": {
+          "Positive": 1.3139,
+          "Neutral": 1.1389,
+          "Negative": 0.0
+        }
+      }
+    },
+    "K-Medoids": {
+      "clusters": {
+        "Positive": {
+          "count": 2707,
+          "percentage": 50.09,
+          "top_terms": [
+            "good",
+            "best",
+            "nice",
+            "thank",
+            "easi",
+            "like",
+            "fast",
+            "love",
+            "amaz",
+            "great",
+            "wow",
+            "simpl",
+            "excel",
+            "servic",
+            "በጣም"
+          ],
+          "representative_comments": [
+            "[MEDOID] Galatoomi atiis😘",
+            "It is so good but it will be best if you add international money transfer method example to buy goods from international online shops( ebay, alibaba, amazone). This simplify our life",
+            "The app it's very good for all paying a bill, sending money, fuel and airplan ticket, it's the best .",
+            "Telebir forever",
+            "A very good App for banking and savings but it should be improved to allow users top up their account from the balance they have in their sim or topping up balance by cards which we buy from any shop and thank you for the good features you give to the app.",
+            "perfect Ethiopian 🇪🇹app"
+          ]
+        },
+        "Neutral": {
+          "count": 1033,
+          "percentage": 19.12,
+          "top_terms": [
+            "use",
+            "በጣም",
+            "interest",
+            "new",
+            "import",
+            "help",
+            "work",
+            "servic",
+            "pleas",
+            "updat",
+            "app",
+            "super",
+            "favorit",
+            "better",
+            "need"
+          ],
+          "representative_comments": [
+            "Badisu sestames",
+            "ቴሌ ብሬ መስራት አቁሟል ምክንያቱን ማወቅ እችላለው",
+            "ብሮ በአንደኛው ሲሜ ተበድሬ ነበር በአንደኛም ስሞክር እምቢ አለ",
+            "[MEDOID] telebirr bankii Mara of keessatti hammateef Karaa salpaadhaan das dadabarsa malaqa kan mijate",
+            "wol gudisuu",
+            "you suke"
+          ]
+        },
+        "Negative": {
+          "count": 1664,
+          "percentage": 30.79,
+          "top_terms": [
+            "not",
+            "work",
+            "not work",
+            "updat",
+            "cannot",
+            "open",
+            "fix",
+            "pleas",
+            "tri",
+            "problem",
+            "say",
+            "even",
+            "time",
+            "crash",
+            "version"
+          ],
+          "representative_comments": [
+            "The features in the app do not work well. When I tried to transfer a package to my phone, they deducted the money from my account but did not send the package to my phone. Its been four days. I called 127 five times and they are of no help. They do not even connect you to their supervisor when asked. They just give silly reasons.",
+            "It requires mobile sim network only. And is not accessible by other networks (wifi or 2nd sim internet networks). So when the mobile Sim's internet network is not working or has lesser balance, we cannot access our telebirr birr account for any transactions. Even to the extent IT IS NOT POSSIBLE TO BUY AIRTIME OR RECHARGE BALANCE to the same mobile Sim. So, considering this implications, it must either work on other networks or usable when there is no sim balance.",
+            "SIM detection. This app, whenever once stops allowing me to login, throwing the famous error, please insert the SIM card that is associated with this account. Very frustrating. There are no VPNs, Data roaming or anything if your telecom does not accept. I'm using iPhone 12 Pro Max, everything up-to-date and still I'm having lots of problems with this app. It needs a lot of work",
+            "Stopped working on iOS 27. It's been 3 weeks now and the app is still not working says \"please insert sim\" while a sim is already there. the support told me they released an update but i did not receive any update, ended up redownloading the app just in case but nothing changed. Very frustrating honestly. Tele needs to address this issue, come on now",
+            "The latest update is not gonna work for us. I cannot even screenshot my receipt. Whats my Evidence. The app should provide receipt for every single payment with full information,however it provide all in one paper with out telling for whom it was paid.",
+            "[MEDOID] In my opinion, Telebirr lacks a lot of things. For example, it does not have a freedom, once the information is filled in by itself, it cannot be edited, and the same goes for the password."
+          ]
+        }
+      },
+      "centroid_distance_matrix": {
+        "Positive": {
+          "Positive": 0.0,
+          "Neutral": 1.3875,
+          "Negative": 1.3201
+        },
+        "Neutral": {
+          "Positive": 1.3875,
+          "Neutral": 0.0,
+          "Negative": 1.1485
+        },
+        "Negative": {
+          "Positive": 1.3201,
+          "Neutral": 1.1485,
+          "Negative": 0.0
+        }
+      }
+    },
+    "Agglomerative": {
+      "clusters": {
+        "Positive": {
+          "count": 2370,
+          "percentage": 43.86,
+          "top_terms": [
+            "good",
+            "best",
+            "nice",
+            "thank",
+            "easi",
+            "like",
+            "fast",
+            "love",
+            "amaz",
+            "great",
+            "wow",
+            "simpl",
+            "excel",
+            "servic",
+            "በጣም"
+          ],
+          "representative_comments": [
+            "Galatoomi atiis😘",
+            "It is so good but it will be best if you add international money transfer method example to buy goods from international online shops( ebay, alibaba, amazone). This simplify our life",
+            "The app it's very good for all paying a bill, sending money, fuel and airplan ticket, it's the best .",
+            "A very good App for banking and savings but it should be improved to allow users top up their account from the balance they have in their sim or topping up balance by cards which we buy from any shop and thank you for the good features you give to the app.",
+            "I have really good experience on telebirr it is too easy to transfer and receive money. also to pay bills.",
+            "Telebir forever"
+          ]
+        },
+        "Neutral": {
+          "count": 875,
+          "percentage": 16.19,
+          "top_terms": [
+            "use",
+            "በጣም",
+            "interest",
+            "new",
+            "import",
+            "work",
+            "servic",
+            "favorit",
+            "need",
+            "better",
+            "app",
+            "open",
+            "updat",
+            "proud",
+            "super"
+          ],
+          "representative_comments": [
+            "Badisu sestames",
+            "ብሮ በአንደኛው ሲሜ ተበድሬ ነበር በአንደኛም ስሞክር እምቢ አለ",
+            "Teke knaw this app",
+            "ከሌለህ የለህም ቴሌ ብር ግን አለህ",
+            "luxurious app",
+            "buufadhe badhaasaa naaf kenna Kaa"
+          ]
+        },
+        "Negative": {
+          "count": 2159,
+          "percentage": 39.95,
+          "top_terms": [
+            "not",
+            "work",
+            "not work",
+            "updat",
+            "pleas",
+            "cannot",
+            "open",
+            "fix",
+            "time",
+            "tri",
+            "problem",
+            "help",
+            "say",
+            "good",
+            "even"
+          ],
+          "representative_comments": [
+            "The latest update is not gonna work for us. I cannot even screenshot my receipt. Whats my Evidence. The app should provide receipt for every single payment with full information,however it provide all in one paper with out telling for whom it was paid.",
+            "The features in the app do not work well. When I tried to transfer a package to my phone, they deducted the money from my account but did not send the package to my phone. Its been four days. I called 127 five times and they are of no help. They do not even connect you to their supervisor when asked. They just give silly reasons.",
+            "SIM detection. This app, whenever once stops allowing me to login, throwing the famous error, please insert the SIM card that is associated with this account. Very frustrating. There are no VPNs, Data roaming or anything if your telecom does not accept. I'm using iPhone 12 Pro Max, everything up-to-date and still I'm having lots of problems with this app. It needs a lot of work",
+            "The worst app. It is hard to purchase a package. I give it 1 star. Please make some updates in its backend logic. do not put everything on the server. You have to make some of the ui static. Otherwise, it always becomes congested and busy with the system.",
+            "It requires mobile sim network only. And is not accessible by other networks (wifi or 2nd sim internet networks). So when the mobile Sim's internet network is not working or has lesser balance, we cannot access our telebirr birr account for any transactions. Even to the extent IT IS NOT POSSIBLE TO BUY AIRTIME OR RECHARGE BALANCE to the same mobile Sim. So, considering this implications, it must either work on other networks or usable when there is no sim balance.",
+            "Stopped working on iOS 27. It's been 3 weeks now and the app is still not working says \"please insert sim\" while a sim is already there. the support told me they released an update but i did not receive any update, ended up redownloading the app just in case but nothing changed. Very frustrating honestly. Tele needs to address this issue, come on now"
+          ]
+        }
+      },
+      "centroid_distance_matrix": {
+        "Positive": {
+          "Positive": 0.0,
+          "Neutral": 1.46,
+          "Negative": 1.2231
+        },
+        "Neutral": {
+          "Positive": 1.46,
+          "Neutral": 0.0,
+          "Negative": 1.1033
+        },
+        "Negative": {
+          "Positive": 1.2231,
+          "Neutral": 1.1033,
+          "Negative": 0.0
+        }
+      }
+    }
+  }
+}

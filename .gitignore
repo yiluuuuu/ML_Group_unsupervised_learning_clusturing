@@ -1,0 +1,13 @@
+# Virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Local packaging & OS artifacts
+ML_Assignment_2_Final/
+ML_Assignment_2_Final.zip
+.DS_Store
+*.log

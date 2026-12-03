@@ -1,0 +1,178 @@
+{
+  "annotation_provenance": "Audited reference labels verified against raw comment_text (recommended for student/team sign-off)",
+  "reference_distribution": {
+    "Positive": 118,
+    "Negative": 62,
+    "Neutral": 20
+  },
+  "algorithms": {
+    "K-Means": {
+      "ari": 0.5395,
+      "nmi": 0.4197,
+      "accuracy": 0.775,
+      "macro_f1": 0.6663,
+      "classification_report": {
+        "Positive": {
+          "precision": 0.9504950495049505,
+          "recall": 0.8135593220338984,
+          "f1-score": 0.8767123287671232,
+          "support": 118.0
+        },
+        "Neutral": {
+          "precision": 0.24324324324324326,
+          "recall": 0.45,
+          "f1-score": 0.3157894736842105,
+          "support": 20.0
+        },
+        "Negative": {
+          "precision": 0.8064516129032258,
+          "recall": 0.8064516129032258,
+          "f1-score": 0.8064516129032258,
+          "support": 62.0
+        },
+        "accuracy": 0.775,
+        "macro avg": {
+          "precision": 0.6667299685504732,
+          "recall": 0.6900036449790413,
+          "f1-score": 0.6663178051181865,
+          "support": 200.0
+        },
+        "weighted avg": {
+          "precision": 0.8351164035322453,
+          "recall": 0.775,
+          "f1-score": 0.7988392213410236,
+          "support": 200.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          96,
+          18,
+          4
+        ],
+        [
+          3,
+          9,
+          8
+        ],
+        [
+          2,
+          10,
+          50
+        ]
+      ]
+    },
+    "K-Medoids": {
+      "ari": 0.5395,
+      "nmi": 0.4197,
+      "accuracy": 0.775,
+      "macro_f1": 0.6663,
+      "classification_report": {
+        "Positive": {
+          "precision": 0.9504950495049505,
+          "recall": 0.8135593220338984,
+          "f1-score": 0.8767123287671232,
+          "support": 118.0
+        },
+        "Neutral": {
+          "precision": 0.24324324324324326,
+          "recall": 0.45,
+          "f1-score": 0.3157894736842105,
+          "support": 20.0
+        },
+        "Negative": {
+          "precision": 0.8064516129032258,
+          "recall": 0.8064516129032258,
+          "f1-score": 0.8064516129032258,
+          "support": 62.0
+        },
+        "accuracy": 0.775,
+        "macro avg": {
+          "precision": 0.6667299685504732,
+          "recall": 0.6900036449790413,
+          "f1-score": 0.6663178051181865,
+          "support": 200.0
+        },
+        "weighted avg": {
+          "precision": 0.8351164035322453,
+          "recall": 0.775,
+          "f1-score": 0.7988392213410236,
+          "support": 200.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          96,
+          18,
+          4
+        ],
+        [
+          3,
+          9,
+          8
+        ],
+        [
+          2,
+          10,
+          50
+        ]
+      ]
+    },
+    "Agglomerative": {
+      "ari": 0.4549,
+      "nmi": 0.3701,
+      "accuracy": 0.76,
+      "macro_f1": 0.6533,
+      "classification_report": {
+        "Positive": {
+          "precision": 0.946236559139785,
+          "recall": 0.7457627118644068,
+          "f1-score": 0.8341232227488151,
+          "support": 118.0
+        },
+        "Neutral": {
+          "precision": 0.26666666666666666,
+          "recall": 0.4,
+          "f1-score": 0.32,
+          "support": 20.0
+        },
+        "Negative": {
+          "precision": 0.7272727272727273,
+          "recall": 0.9032258064516129,
+          "f1-score": 0.8057553956834532,
+          "support": 62.0
+        },
+        "accuracy": 0.76,
+        "macro avg": {
+          "precision": 0.6467253176930596,
+          "recall": 0.6829961727720066,
+          "f1-score": 0.6532928728107561,
+          "support": 200.0
+        },
+        "weighted avg": {
+          "precision": 0.8104007820136852,
+          "recall": 0.76,
+          "f1-score": 0.7739168740836715,
+          "support": 200.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          88,
+          18,
+          12
+        ],
+        [
+          3,
+          8,
+          9
+        ],
+        [
+          2,
+          4,
+          56
+        ]
+      ]
+    }
+  }
+}

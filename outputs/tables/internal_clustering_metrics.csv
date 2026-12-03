@@ -1,0 +1,4 @@
+Algorithm,Silhouette_Score,Davies_Bouldin_Index,Calinski_Harabasz_Index,Runtime_Seconds,Positive_Count,Neutral_Count,Negative_Count
+K-Means,0.4332,0.9896,3555.75,0.06,2648,1022,1734
+K-Medoids,0.4318,0.97,3523.3,2.765,2707,1033,1664
+Agglomerative,0.3921,1.1,2984.62,0.878,2370,875,2159

@@ -1,0 +1,4 @@
+Algorithm,ARI,NMI,Accuracy,Macro_F1
+K-Means,0.5395,0.4197,0.775,0.6663
+K-Medoids,0.5395,0.4197,0.775,0.6663
+Agglomerative,0.4549,0.3701,0.76,0.6533
